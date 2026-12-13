@@ -115,7 +115,7 @@
     "noUnderline": false
   },
   "Linebreaker": {
-    "desc": "- Valor máximo: 5.\\n\n- Ao acertar um ataque com uma Attack Skill: Cause +(Stack x 10)% de dano.\\n \n- Início da cena: Ganhe (Stack x 5) de Shield.\\n\\n\n\nc(#FF0000){~动能冲击仅仅是一种后果……~}",
+    "desc": "- Valor máximo: 5.\\n\n- Ao acertar um ataque com uma Attack Skill: cause +(Stack x 10)% de dano.\\n \n- Início da cena: Ganhe (Stack x 5) de Shield.\\n\\n\n\nc(#FF0000){~动能冲击仅仅是一种后果……~}",
     "type": "positive",
     "noUnderline": false
   },
@@ -360,12 +360,12 @@
     "noUnderline": true
   },
   "Strider [Wu]": {
-    "desc": "- Valor máximo: 3.\\n\n- Início da cena: Ganhe 2 Haste para cada 1 na Stack.\\n\n- Ao acertar um ataque utilizando uma Attack Skill: Aplique Rupture e Tremor com base na Stack.\\n\\n\n\nc(#FF0000){~吴氏一脉的成员，必须具备足够快的速度来保护大小姐……~}\n",
+    "desc": "- Valor máximo: 3.\\n\n- Início da cena: ganhe 2 Haste para cada 1 na Stack.\\n\n- Ao acertar um ataque utilizando uma Attack Skill: aplique Rupture e Tremor com base na Stack.\\n\\n\n\nc(#FF0000){~吴氏一脉的成员，必须具备足够快的速度来保护大小姐……~}\n",
     "type": "positive",
     "noUnderline": false
   },
   "Berserker [Wuhan Xia]": {
-    "desc": "- Se transforme em uma fera Heishou.\\n\n- Máx & Min Speed +2.\\n\n- Seus ataques causam +50% de dano.\\n\n- Movimento máximo aumentado em +30 feet.\\n\n- Ao acertar um ataque com uma Attack Skill: Ative Tremor Burst no alvo e Ganhe 10 Shield fixo (Máx. 2x por cena).\\n\\n\n\nc(#FF0000){~这是巅峰……~}\n",
+    "desc": "- Se transforme em uma fera Heishou.\\n\n- Máx & Min Speed +2.\\n\n- Seus ataques causam +50% de dano.\\n\n- Movimento máximo aumentado em +30 feet.\\n\n- Ao acertar um ataque com uma Attack Skill: ative Tremor Burst no alvo e Ganhe 10 Shield fixo (Máx. 2x por cena).\\n\\n\n\nc(#FF0000){~这是巅峰……~}\n",
     "type": "positive",
     "noUnderline": false
   },

@@ -3,7 +3,7 @@ S-OVERVIEW
 NAME: Axel Weber
 HP: ???
 STAGGER: ???
-LEVEL: 67
+LEVEL: 70
 CA: ???
 SPEED: ???
 
@@ -18,14 +18,14 @@ BLUNT: vulnerable
 
 DESCRIPTION (Detalhes Gerais)
 {
-**Idade:** ...
+**Idade:** 39
 **Sexo:** Masculino
-**Altura:** ...
-**Aniversário:** ...
-**Personalidade:** ...
-**Especialidade:** ...
-**Adora:** ...
-**Odeia:** ...
+**Altura:** 1,74 m 
+**Aniversário:** 24 de junho
+**Personalidade:** Apenas um cara tranquilo
+**Especialidade:** Assasinato
+**Adora:** Coisas Acontecendo
+**Odeia:** Monotonia
 }
 
 DESCRIPTION (Lore)
@@ -206,7 +206,7 @@ BASE-POWER: 25
 INFO
 {
 (on_use) Essa Skill não ativa Defense Skills
-(on_use) Essa Skill causa +100% de dano adicional
+(on_use) Essa Skill causa +100% de dano
 (on_use) Essa Skill causa +400% de dano em um ataque unilateral
 (on_use) Ganhe 5 @Poise e +3 @Poise Count (Máx. 1x por cena)
 }

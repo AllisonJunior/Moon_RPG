@@ -18,14 +18,14 @@ BLUNT: normal
 
 DESCRIPTION (Detalhes Gerais)
 {
-**Idade:** ...
+**Idade:** 41 anos
 **Sexo:** Masculino
-**Altura:** ...
-**Aniversário:** ...
-**Personalidade:** ...
-**Especialidade:** ...
-**Adora:** ...
-**Odeia:** ...
+**Altura:** 1,96 m
+**Aniversário:** Não sabe 
+**Personalidade:** Um homem sério e confiante de suas habilidades
+**Especialidade:** Combate de larga escala, destruição e proteção
+**Adora:** Ler, Vigiar e Correr
+**Odeia:** Lutar, destruir, assasinos, televisão, corps, traidores e trapaceiros
 }
 
 DESCRIPTION (Lore)
@@ -51,8 +51,8 @@ COST: mp: 0
 
 COIN
 {
-(on_hit) Aplique 2 @Rupture
-(on_hit) Aplique 2 @Tremor
+(on_hit) Aplique 1 @Rupture
+(on_hit) Aplique 1 @Tremor
 }
 
 
@@ -71,11 +71,16 @@ MP: 1
 IMG: s1
 COST: MP: 1
 
+INFO
+{
+@Atk_Weight atkw(2)
+}
+
 COIN
 {
 (on_hit) Aplique 2 @Rupture
-(on_hit) Aplique 3 @Tremor
-(on_hit) Aplique 1 @Bind na próxima cena
+(on_hit) Aplique 2 @Tremor
+(on_hit) Aplique 2 @Bind na próxima cena
 } 
 
 END
@@ -142,6 +147,7 @@ COST: MP: 3
 
 INFO
 {
+@Atk_Weight atkw(4)
 (on_use) Se essa unidade for mais rápida que o alvo, essa Skill causa +200% de dano 
 (on_use) Cause dano adicional igual a @Bind no alvo
 }
@@ -158,11 +164,12 @@ COIN (u)
 @(Unbreakable Coin)
 (on_hit) Aplique 1 @(Deathrite [Concussion])
 (on_hit) Ative @(Tremor Burst) no alvo 2x, então reduza o @Tremor Count em 2
+(on_hit) O alvo principal sofre dano igual a @Tremor
 }
 
 END
 {
-(scene_end) Ganhe 2 @(Attack Power Up) (Máx. 1x por cena)
+(scene_end) Ganhe 1 @(Attack Power Up)
 }
 
 E-SKILLS
@@ -175,14 +182,14 @@ PASSIVE (Um Mero Cachecol...)
 {
 **Início do combate:** Se c(#FFA500){Moon Office Fixer - Saya} ou ████████████████████ estiver em campo ganhe @(Berserker [Wuhan Xia]). Esse efeito não ativa caso o combate comece com qualquer uma das duas desestabilizadas.\n
 
-Uma vez por combate ao atingir 25% ou menos da sua vida máxima ganhe 1 @(Power Up) por todo o combate.\n
-
-Uma vez por cena quando um aliado acertar um ataque utilizando uma Skill, se você possuir alcance, utilize ~Subjugação [征服]~ como um ataque unilateral nesse mesmo alvo.
+Uma vez por combate ao atingir 25% ou menos da sua vida máxima ganhe 2 @(Power Up) e 1 @(Clash Power Up) por todo o combate.\n
 }
 
 PASSIVE (Monstro [怪物])
 {
-**Início do Combate:** Ganhe 25 Shield fixo.\n
+**Início do Combate:** Ganhe Shield fixo igual a 10% da sua vida máxima.\n
+
+No início do seu turno ganhe Shield fixo igual a sua (Fortitude + 5).\n
 
 No fim da cena em que @(Strider [Wu]) e @Linebreaker chegam a seu valor máximo, ganhe @(Berserker [Wuhan Xia]). Caso você tenha ganho @(Berserker [Wuhan Xia]) por outros meios, ganhe no lugar 50 Shield fixo.\n
 
@@ -190,12 +197,12 @@ Durante um combate os seguintes efeitos são ativados:
 - Ao aplicar @(Deathrite [Concussion]) ganhe 1 Shield fixo.
 - Ao ativar @(Tremor Burst) ganhe 2 Shield fixo.
 - Ao ganhar @(Strider [Wu]) ou @Linebreaker excedente, ganhe 2 Shield fixo.
-- Ao ser acertado ainda com Shield, aplique +1 @Tremor Count no atacante.
+- Ao ser acertado ainda com Shield, aplique +1 @Tremor Count e +1 @Rupture Count no atacante.
 }
 
 PASSIVE (Heishou - Filial Wu)
 { 
-Sofra -20% de dano de @Rupture e a quantidade aumentada da Marca de Stagger por @Tremor é reduzida em 30% (ambos arredondado para baixo).
+Sofra -20% de dano de @Rupture e a quantidade aumentada da Marca de Stagger por @Tremor é reduzida em 30% (ambos arredondados para baixo).
 }
 
 E-PASSIVES
@@ -214,9 +221,10 @@ COST: mp: 0
 
 INFO
 {
-Essa Defense Skill pode ser utilizada em um Clash
+Essa Defense Skill pode ser utilizada para Clash
 (on_use) Se essa unidade for mais rápida que o alvo, Final Power +1
 (scene_end) Ganhe 2 @Haste
+(scene_end) Ganhe 2 @(Defense Power Up) (Máx. 1x por cena)
 (scene_end) Ganhe 1 @Linebreaker
 }
 
