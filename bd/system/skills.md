@@ -19,7 +19,7 @@ Attack Skills se tratam de habilidades ofensivas que comumente são o foco quand
 
 <img src="../../res/info/attack_skill.png">
 
-No caso de Skills com moedas negativas, a regra do cálculo de dano é alterada para adicionar o Base Power nos cálculos ao invés do Coin Power.
+No caso de Skills com moedas negativas, a regra do cálculo de dano é alterada para adicionar o Base Power nos cálculos ao invés do uso de Coin Power.
 
 <br>
 <br>
