@@ -1,6 +1,6 @@
 {
   "Nails": {
-    "desc": "- Início do turno: Ganhe 1 Bleed e aumente o Bleed Count com base na Stack.\\n\n- Fim do turno: Reduza a Stack pela metade (arredondado para baixo).",
+    "desc": "- Início do turno: ganhe 1 Bleed e aumente o Bleed Count com base na Stack.\\n\n- Fim do turno: reduza a Stack pela metade (arredondado para baixo).",
     "type": "negative",
     "noUnderline": false
   },
@@ -10,7 +10,7 @@
     "noUnderline": false
   },
   "HP Healing Down": {
-    "desc": "- Valor máximo: 10.\\n\n- Por esta cena: A cura provinda de Skills e Passivas é reduzida em -(Stack x 10)%.",
+    "desc": "- Valor máximo: 10.\\n\n- Por esta cena: a cura provinda de Skills e Passivas é reduzida em -(Stack x 10)%.",
     "type": "negative",
     "noUnderline": false
   },
@@ -25,12 +25,12 @@
     "noUnderline": false
   },
   "Clash Power Down": {
-    "desc": "Por essa cena: Todas as moedas de Skills perdem Clash Power com base na Stack. ",
+    "desc": "Por essa cena: todas as moedas de Skills perdem Clash Power com base na Stack. ",
     "type": "negative",
     "noUnderline": false
   },
   "Damage Down": {
-    "desc": "- Valor máximo: 10.\\n\n- Por esta cena: Seus ataques causam -(Stack x 10)% de dano.",
+    "desc": "- Valor máximo: 10.\\n\n- Por esta cena: seus ataques causam -(Stack x 10)% de dano.",
     "type": "negative",
     "noUnderline": false
   },
@@ -45,12 +45,12 @@
     "noUnderline": false
   },
   "Attack Power Down": {
-    "desc": "Por essa cena: Todas as Attack Skills e E.G.O Skills perdem Final Power com base na Stack.",
+    "desc": "Por essa cena: todas as Attack Skills e E.G.O Skills perdem Final Power com base na Stack.",
     "type": "negative",
     "noUnderline": false
   },
   "Deathrite [Concussion]": {
-    "desc": "- Valor máximo: 10.\\n\n- Aumente o dano de Rupture em +(Stack x 10)%.\\n\n- Aumente o quanto a Marca de Stagger é aumentada com Tremor Burst em +(Stack x 10)%.\\n\n- Fim da cena: Ganhe 1 Bind para cada 2 na Stack.\\n\\n\n\nc(#FF0000){~死亡在所难免……即便是对怪物而言……~}",
+    "desc": "- Valor máximo: 10.\\n\n- Aumente o dano de Rupture em +(Stack x 10)%.\\n\n- Aumente o quanto a Marca de Stagger é aumentada com Tremor Burst em +(Stack x 10)%.\\n\n- Fim da cena: ganhe 1 Bind para cada 2 na Stack.\\n\\n\n\nc(#FF0000){~死亡在所难免……即便是对怪物而言……~}",
     "type": "negative",
     "noUnderline": false
   },
@@ -105,7 +105,7 @@
     "noUnderline": false
   },
   "Tremor - Neigong": {
-    "desc": "- Quando Tremor Burst é Ativado: Sofra (Stack + Rupture + Shield do Atacante) de dano.\\n\n- Fim da cena: Ganhe +1 Rupture Count e sofra dano com base na Stack.\\n\\n\n\nc(#FF0000){~一个其真正价值……绝不可被试探的怪物。~}",
+    "desc": "- Quando Tremor Burst é Ativado: sofra (Stack + Rupture + Shield do Atacante) de dano.\\n\n- Fim da cena: ganhe +1 Rupture Count e sofra dano com base na Stack.\\n\\n\n\nc(#FF0000){~一个其真正价值……绝不可被试探的怪物。~}",
     "type": "negative",
     "noUnderline": false
   },
@@ -150,22 +150,22 @@
     "noUnderline": false
   },
   "Sinking": {
-    "desc": "Quando acertado: Sofra dano de sanidade com base na Stack. Então reduza o Count em 1 (unidades sem sanidade ou em pânico sofrem dano igual a Stack).",
+    "desc": "Quando acertado: sofra dano de sanidade com base na Stack, então reduza o Count em 1 (unidades sem sanidade ou em pânico sofrem dano com base na Stack).",
     "type": "negative",
     "noUnderline": false
   },
   "Bristle": {
-    "desc": "- Ao ser acertado por Axel Weber: Sofra dano na vida e sanidade igual a (Stack + Sinking Count).\\n\n- Unidades com sanidade: Mudam o seu tipo de pânico para Bristles.\\n\n- Unidades sem sanidade: Clash Power -1.\\n\n- Aplique a condicional de \"Unidades sem sanidade\" a unidades que não podem ter seu tipo de pânico alterado.\n\\n\\n\n\n※ Bristles - Efeitos de Pânico:\\n\n- Clash Power -2\\n\n- Fim da cena: Ganhe 2 Sinking e +2 Sinking Count\\n\\n\n\nc(#FF0000){~Primum pungo... Deinde altera fit punctura, quae sanguinem dissolvit... vel potius... in ea quae setas voco transformat... Quo magis pungo...~}",
+    "desc": "- Ao ser acertado por Axel Weber: sofra dano na vida e sanidade igual a (Stack + Sinking Count).\\n\n- Unidades com sanidade: mudam o seu tipo de pânico para Bristles.\\n\n- Unidades sem sanidade: Clash Power -1.\\n\n- Aplique a condicional de \"Unidades sem sanidade\" a unidades que não podem ter seu tipo de pânico alterado.\n\\n\\n\n\n※ Bristles - Efeitos de Pânico:\\n\n- Clash Power -2\\n\n- Fim da cena: ganhe 2 Sinking e +2 Sinking Count\\n\\n\n\nc(#FF0000){~Primum pungo... Deinde altera fit punctura, quae sanguinem dissolvit... vel potius... in ea quae setas voco transformat... Quo magis pungo...~}",
     "type": "negative",
     "noUnderline": false
   },
   "Bristle Shard": {
-    "desc": "- Valor máximo: 10.\\n\n- Em um acerto: Sofra +(Stack x 10)% de dano de Bristle.\\n\n- Início da cena: Ganhe 1 Fragile para cada 2 na Stack.\\n\\n\n\nc(#FF0000){~Exemplum parvum doloris, qui illatus est et inferetur...~}\n",
+    "desc": "- Valor máximo: 10.\\n\n- Em um acerto: sofra +(Stack x 10)% de dano de Bristle.\\n\n- Início da cena: ganhe 1 Fragile para cada 2 na Stack.\\n\\n\n\nc(#FF0000){~Exemplum parvum doloris, qui illatus est et inferetur...~}\n",
     "type": "negative",
     "noUnderline": false
   },
   "Butterfly": {
-    "desc": "- Quando acertado: O atacante recupera 2 de sanidade.\\n\n- Quando acertado, se essa unidade não possuir sanidade ou estiver com menos de 0 de sanidade: Sofra (Sinking + (Stack x 2)) de dano.\\n\n- Fim da cena: Ganhe +2 Sinking Count.\\n\n- Efeitos externos não podem aumentar a quantidade da aplicação desse efeito.",
+    "desc": "- Quando acertado, o atacante ganha +2 de sanidade.\\n\n- Quando acertado, se essa unidade não possuir sanidade ou estiver com menos de 0 de sanidade: sofra (Sinking + (Stack x 2)) de dano.\\n\n- Fim da cena: ganhe +2 Sinking Count.\\n\n- Efeitos externos não podem aumentar a aplicação ou Stack desse efeito.",
     "type": "negative",
     "noUnderline": false
   },
@@ -205,7 +205,7 @@
     "noUnderline": false
   },
   "Poison": {
-    "desc": "Fim da cena: Sofra dano com base na Stack, então reduza a Stack pela metade.\n \n\n",
+    "desc": "Fim da cena: sofra dano com base na Stack, então reduza a Stack pela metade.\n \n\n",
     "type": "negative",
     "noUnderline": false
   },
@@ -220,12 +220,12 @@
     "noUnderline": false
   },
   "Bloodied": {
-    "desc": "- Por esta cena: Não perca Bleed Count.\\n\n- Fim da cena: Reduza a Stack em 1, se a Stack for reduzida a 0 esse efeito expira.\n ",
+    "desc": "- Por esta cena: não perca Bleed Count.\\n\n- Fim da cena: reduza a Stack em 1, se a Stack for reduzida a 0 esse efeito expira.\n ",
     "type": "negative",
     "noUnderline": false
   },
   "Prey [Viktor Valenhardt]": {
-    "desc": "- Fim da cena: Ganhe +2 Bleed Count.\\n\n- Quando Bleed é ativado, sofra dano de Stagger igual a metade do dano de Bleed sofrido.\\n\n- Ao ser acertado por Viktor Valenhardt, o mesmo recupera 3 de Vida.\\n\n- Este efeito expira se for aplicado em um outro alvo ou se o Bleed nessa unidade expirar.\\n\\n\n\nc(#FF0000){~Un ennemi... non... ma proie.~}\n\n",
+    "desc": "- Fim da cena: ganhe +2 Bleed Count.\\n\n- Quando Bleed é ativado, sofra dano de Stagger igual a metade do dano de Bleed sofrido.\\n\n- Ao ser acertado por Viktor Valenhardt, o mesmo recupera 3 de Vida.\\n\n- Este efeito expira se for aplicado em um outro alvo ou se o Bleed nessa unidade expirar.\\n\\n\n\nc(#FF0000){~Un ennemi... non... ma proie.~}\n\n",
     "type": "negative",
     "noUnderline": false
   },
@@ -275,7 +275,7 @@
     "noUnderline": false
   },
   "Poise": {
-    "desc": "- Valor máximo da Stack: 40.\\n\n- Ao realizar um ataque: Para cada 5 na Stack, reduza o crítico do seu ataque em 1. Então reduza o Count em 1.",
+    "desc": "- Valor máximo da Stack: 40.\\n\n- Ao realizar um ataque: Para cada 5 na Stack, reduza o crítico do seu ataque em 1, então reduza o Count em 1.",
     "type": "positive",
     "noUnderline": false
   },
@@ -325,17 +325,17 @@
     "noUnderline": false
   },
   "Rupture": {
-    "desc": "Quando acertado: Sofra dano com base na Stack. Então reduza o Count em 1.",
+    "desc": "Quando acertado: sofra dano com base na Stack, então reduza o Count em 1.",
     "type": "negative",
     "noUnderline": false
   },
   "Tremor": {
-    "desc": "Quando Tremor Burst é ativado: Aumente a Marca de Stagger com base na Stack.\n",
+    "desc": "Quando Tremor Burst é ativado: aumente a Marca de Stagger com base na Stack.\n",
     "type": "negative",
     "noUnderline": false
   },
   "Haste": {
-    "desc": "Por esta cena: Speed aumentada com base na Stack.",
+    "desc": "Por esta cena: a Speed é aumentada com base na Stack.",
     "type": "positive",
     "noUnderline": false
   },
@@ -345,7 +345,7 @@
     "noUnderline": false
   },
   "Bind": {
-    "desc": "Por esta cena: Speed reduzida com base na Stack.",
+    "desc": "Por esta cena: a Speed é reduzida com base na Stack.",
     "type": "negative",
     "noUnderline": false
   },
@@ -385,7 +385,7 @@
     "noUnderline": false
   },
   "Bleed": {
-    "desc": "Ao agir: Sofra dano com base na Stack. Então reduza o Count em 1.",
+    "desc": "Ao agir: sofra dano com base na Stack, então reduza o Count em 1.",
     "type": "negative",
     "noUnderline": false
   },
@@ -405,7 +405,7 @@
     "noUnderline": true
   },
   "Burn": {
-    "desc": "Fim da cena: Sofra dano igual a Stack. Então reduza o Count em 1.",
+    "desc": "Fim da cena: sofra dano com base na Stack, então reduza o Count em 1.",
     "type": "negative",
     "noUnderline": false
   },

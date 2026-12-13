@@ -63,8 +63,8 @@ SIN: gloom
 FLAVOR: E.G.O Weapon
 DMG: 2d12 + Prudência [65 feet]
 DMG_TYPE: pierce
-COIN-POWER: +3
-BASE-POWER: 6
+COIN-POWER: +5
+BASE-POWER: 10
 COST: MP: 1, SP: 5
 
 INFO
@@ -119,33 +119,6 @@ COIN
 
 ---
 
-NAME: Honras Funebres
-FLAVOR: Skill 1-2
-IMG: s1_2
-SIN: gloom
-DMG_TYPE: pierce
-MP: 1
-COST: mp: 1
-BASE-POWER: 10
-COIN-POWER: +6
-
-INFO
-{
-(on_use) Ganhe +3 @Poise @Count
-}
-
-COIN (u)
-{
-(on_hit) Aplique 2 @Sinking e 2 @Bristle
-(on_crit) Aplique +3 @Sinking Count
-@(Joint Combo): c(#FFA500){Moon Office Fixer - Saya}
-- (on_use) Cause +100% de dano
-- (on_use) Ganhe +2 @Poise Count
-- (on_hit) Aplique +3 @Rupture Count
-}
-
----
-
 NAME: Confronto Direto
 IMG: s2
 SIN: gluttony
@@ -178,66 +151,9 @@ COIN
 
 END
 {
-(scene_end) Ganhe 1 @(E.G.O Resource Amp)
+(scene_end) Ganhe @(E.G.O Resource Amp)
 (scene_end) Ganhe 1 @Commander
 (scene_end) Ganhe 2 @Crit_Dmg_Up
-}
-
----
-
-NAME: Dupla Execução
-FLAVOR: Skill 2-2
-IMG: s2_2
-SIN: gluttony
-DMG_TYPE: pierce
-MP: 2
-COST: mp: 2
-COIN-POWER: +5
-BASE-POWER: 5
-
-INFO
-{
-(on_use) Ganhe 2 @Commander
-(before_attack) Ganhe 4 @(Crit Dmg Up)
-}
-
-COIN (u)
-{
-(on_hit) Aplique 5 @Sinking
-(on_crit) Ganhe +1 @Poise Count
-@(Joint Combo): c(#FFA500){Moon Office Fixer - Saya}
-- (on_use) Ganhe 3 @(Crit Dmg Up)
-}
-
-COIN (u)
-{
-(on_hit) Aplique 5 @Bristle
-(on_crit) Ganhe +1 @Poise Count
-@(Joint Combo): c(#FFA500){Moon Office Fixer - Saya}
-- (on_hit) Aplique 3 @Rupture
-}
-
-COIN (u)
-{
-(on_hit) Ative o @Sinking no alvo, então reduza a Count em 1
-(on_crit) Ganhe +1 @Poise Count
-@(Joint Combo): c(#FFA500){Moon Office Fixer - Saya}
-- (on_use) Ganhe +2 @Poise Count
-}
-
-COIN (u)
-{
-(on_hit) Ative o @Bristle no alvo
-(on_crit) Ganhe +1 @Poise Count
-@(Joint Combo): c(#FFA500){Moon Office Fixer - Saya}
-- (on_use) Cause +100% de dano
-- (on_hit) Aplique +3 @Rupture Count
-}
-
-END
-{
-(turn_end) Ganhe 2 @(E.G.O Resource Amp)
-(turn_end) Ganhe 2 @(Crit Dmg Up)
 }
 
 ---
@@ -259,6 +175,7 @@ INFO
 (on_use) Para cada @Commander cause +3 de dano adicional
 (before_attack) Aplique 1 @Fragile
 (before_attack) Aplique 1 @Bristle
+(before_attack) Aplique 1 @Sinking
 }
 
 COIN (u)
@@ -271,49 +188,13 @@ COIN (u)
 END
 {
 (attack_end) Entre os aliados que podem agir, escolha um e então ative @Command no mesmo
-(skill_end) Ganhe @(Sinergy [Axel Weber])
-}
-
----
-
-NAME: Fim
-IMG: s3_2
-FLAVOR: Skill 3-2
-SIN: pride
-DMG_TYPE: pierce
-MP: 3
-COST: mp: 3
-COIN-POWER: +14
-BASE-POWER: 20
-
-INFO
-{
-(on_use) Essa Skill causa +200% de dano adicional
-(before_attack) Aplique 5 @Fragile
-(before_attack) Aplique 5 @Bristle e 5 @Sinking
-}
-
-COIN (u)
-{
-@(Unbreakable Coin)
-(on_hit) Ative o @Bristle e @Sinking no alvo
-(on_crit) Ative o @Bristle e @Sinking no alvo
-@(Joint Combo): c(#FFA500){Moon Office Fixer - Saya}
-- (on_use) Cause +100% de dano
-- (on_use) Ganhe +5 SP
-}
-
-END
-{
-(attack_end) Entre os aliados que podem agir, escolha um e então ative @Command no mesmo
-(skill_end) Se c(#FFA500){Moon Office Fixer - Saya} estiver em campo, puder agir e tiver alcance, a mesma usa ~Separar~ no alvo desse ataque
 (skill_end) Ganhe @(Sinergy [Axel Weber])
 }
 
 ---
 
 NAME: Execução
-IMG: s3_3
+IMG: s3_2
 FLAVOR: Skill 3-2
 SIN: pride
 DMG_TYPE: pierce
@@ -324,35 +205,35 @@ BASE-POWER: 25
 
 INFO
 {
+(on_use) Essa Skill não ativa Defense Skills
 (on_use) Essa Skill causa +100% de dano adicional
 (on_use) Essa Skill causa +400% de dano em um ataque unilateral
-(on_use) Ganhe 5 @Poise e +2 @Poise Count (Máx. 1x por cena)
+(on_use) Ganhe 5 @Poise e +3 @Poise Count (Máx. 1x por cena)
 }
 
 COIN (u)
 {
+@(Unbreakable Coin)
 (on_hit) Aplique 3 @Sinking
 }
 
 COIN (u)
 {
+@(Unbreakable Coin)
 (on_hit) Aplique 2 @Bristle
 }
 
 COIN (u)
 {
+@(Unbreakable Coin)
 (on_hit) Ative o @Sinking no alvo
 (on_hit) Ative o @Bristle no alvo
 }
 
 COIN (u)
 {
+@(Unbreakable Coin)
 (on_hit) Cause (@Poise x @Poise Count) de dano
-}
-
-END
-{
-(on_kill) Ganhe um uso adicional gratuito dessa Skill na próxima cena
 }
 
 E-SKILLS
@@ -363,38 +244,31 @@ S-PASSIVES
 
 PASSIVE (E.G.O::Solemn Lament)
 {
-**Início do Combate:** Ganhe 8 @The_Living_&_The_Departed e 3 de sanidade.\n
+**Início do Combate:** Ganhe 8 @The_Living_&_The_Departed e ganhe +5 de sanidade\n
 
-Como uma ação livre única por cena essa unidade pode utilizar @(Reload [Solemn Lament]), usos adicionais requerem o gasto de uma ação.\n
-
-Ao ganhar um clash com uma Attack Skill, aplique 1 @Butterfly.\n
-
-Uma vez por cena ao acertar um ataque utilizando uma Attack Skill, aplique 1 @Butterfly.
+Como uma ação livre única por cena essa unidade pode utilizar @(Reload [Solemn Lament]), usos adicionais requerem o gasto de uma ação\n
 }
 
 PASSIVE (Remanescente)
 {
-**Início do Combate:** Ganhe +4 @Poise Count, 1 @Commander e 1 @Protection.\n
+**Início do Combate:** Ganhe +5 @Poise Count, 1 @Commander e 2 @Protection\n
 
 Durante um combate os seguintes benefícios são ativados: 
-- No início da cena ganhe Shield igual a 10% da sua vida máxima.
-- Você sofre -15% de dano de ataques unilaterais (após as resistências).
-- Se um alvo que você atacou ao menos uma vez estiver prestes a perder @Sinking, consuma nele 2 @Bristle para aplicar +3 @Sinking Count (Máx. 1x por alvo).
-- No fim da cena em que essa unidade entrou em Stagger recupere-se da Stagger (com exceção de Staggers forçadas).
+- No início de uma cena ganhe Shield igual a 10% da sua vida máxima
+- Você sofre -15% de dano de ataques unilaterais
+- No fim da cena em que você entrar em Stagger recupere-se da Stagger (com exceção de Staggers forçadas)
+- Se um alvo atacado por você estiver prestes a perder @Sinking, você pode consumir nele 2 @Bristle para aplicar +3 @Sinking Count (Máx. 1x por alvo por cena)
 }
 
 PASSIVE (Indiferença)
 {
-Sua sanidade não pode ser reduzida por efeitos negativos como @Sinking, por isso esses efeitos agora somente causam dano.\n
+Sua sanidade não pode ser reduzida por efeitos negativos como @Sinking, você sofre dano no lugar\n
 
-Caso essa unidade seja a única aliada em campo: 
-- Ganhe acesso a Attack Skill ~Execução~. 
-- O custo do MP de todas as Attack Skills é reduzido em 1. Se c(#FFA500){Moon Office Fixer - Saya} ou c(#FFA500){Moon Office Fixer - Hana} entrarem no estado Desestabilizado esse efeito ativa independente da condicional inicial.
-}
+Caso essa unidade seja a única em pé no campo: 
+- Ganhe acesso a Attack Skill ~Execução~
+- O custo de MP de todas as Attack Skills é reduzido em 1\n
 
-PASSIVE (Sinergia de Monstros)
-{
-Se c(#FFA500){Moon Office Fixer - Saya} estiver em campo converta todas as Attack Skills para a sua variação especial.
+Os efeitos acima ativam independente da condicional caso c(#FFA500){Moon Office Fixer - Saya} ou c(#FFA500){Moon Office Fixer - Hana} fiquem desestabilizadas
 }
 
 E-PASSIVES
@@ -419,7 +293,7 @@ INFO
 
 COIN
 {
-(on_evade) Ganhe +2 SP
+(on_evade) Ganhe +2 de sanidade
 }
 
 END

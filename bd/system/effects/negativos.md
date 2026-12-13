@@ -11,6 +11,7 @@
 @Poison
 @Paralyze
 @Bind
+@Nails
 @(HP Healing Down)
 @(Damage Down)
 @(Power Down)
