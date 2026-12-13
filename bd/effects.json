@@ -1,4 +1,9 @@
 {
+  "Defense Power Down": {
+    "desc": "Por esta cena: Defense Skills perdem Final Power com base na Stack.",
+    "type": "negative",
+    "noUnderline": false
+  },
   "Nails": {
     "desc": "- Início do turno: ganhe 1 Bleed e aumente o Bleed Count com base na Stack.\\n\n- Fim do turno: reduza a Stack pela metade (arredondado para baixo).",
     "type": "negative",
@@ -210,7 +215,7 @@
     "noUnderline": false
   },
   "Consequence": {
-    "desc": "Quando um efeito é ativado: Sofra dano com base na Stack.",
+    "desc": "Quando um efeito é ativado: sofra dano com base na Stack.",
     "type": "negative",
     "noUnderline": false
   },
@@ -249,8 +254,8 @@
     "type": "positive",
     "noUnderline": false
   },
-  "important_to_me": {
-    "desc": "- Min. & Máx. Speed +3.\\n\n- Skills Final Power +1.\\n\n- Uma vez por combate essa unidade pode negar completamente o dano de um ataque.\\n\n- Ao acertar um ataque com uma Attack Skill: Aplique 1 Consequence.\\n\n- Início da cena: Ganhe 25 Shield e Perca -5 de sanidade (não reduz para baixo de -40).",
+  "Important To Me": {
+    "desc": "- Min. & Máx. Speed +5.\\n\n- Skills Final Power +1.\\n\n- Início da cena: Ganhe 25 Shield e Perca -5 de sanidade (não reduz para baixo de -40).\\n\n- Uma vez por combate essa unidade pode negar completamente o dano e efeitos negativos de um ataque.\\n\n- Uma vez por combate ao ter seus pontos de vida reduzidos a 0, os fixe em 1 pela cena.",
     "type": "positive",
     "noUnderline": false
   },
@@ -300,7 +305,7 @@
     "noUnderline": false
   },
   "Power Down": {
-    "desc": "Por essa cena: Todas as Skills perdem Final Power com base na Stack.",
+    "desc": "Por essa cena: todas as Skills perdem Final Power com base na Stack.",
     "type": "negative",
     "noUnderline": false
   },

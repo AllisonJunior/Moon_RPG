@@ -12,6 +12,7 @@
 @(Damage Up)
 @(Power Up)
 @(Attack Power Up)
+@(Defense Power Up)
 @(Clash Power Up)
 @(Base Power Up)
 

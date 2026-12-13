@@ -16,6 +16,7 @@
 @(Damage Down)
 @(Power Down)
 @(Attack Power Down)
+@(Defense Power Down)
 @(Clash Power Down)
 
 </div>

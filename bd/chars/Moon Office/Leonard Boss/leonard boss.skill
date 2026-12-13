@@ -3,7 +3,7 @@ S-OVERVIEW
 NAME: Leonard Boss
 HP: ???
 STAGGER: ???
-LEVEL: 67
+LEVEL: 70
 CA: ???
 SPEED: ???
 
@@ -70,15 +70,14 @@ IMG: s1
 
 INFO
 {
-Os efeitos aplicados em aliados podem ser aplicados no Fim da Cena
 @Duality
-(on_use) Perca -3 SP
+(on_use) Perca -5 de sanidade
 (on_use) Se o alvo dessa Skill é um aliado: 
-- Aplique 1 @(Defense Power Up) ou 1 @(Attack Power Up)
-- Aplique 1 @Protection ou 1 @(Damage Up)
-- Aplique 10 Shield fixo 
+- Aplique 1 @(Defense Power Up) ou 1 @(Attack Power Up) nesta ou na próxima cena
+- Aplique 1 @Protection ou 1 @(Damage Up) nesta ou na próxima cena
+- Aplique 10 de Shield fixo 
 - Recupere 10 de Vida do alvo
-- Recupere +3 SP do alvo
+- Recupere +3 de sanidade do alvo
 - Encerre essa Skill
 }
 
@@ -94,15 +93,15 @@ NAME: Toma isso seu &#@%$!!!!
 SIN: envy
 DMG_TYPE: blunt
 COIN-POWER: -4
-BASE-POWER: 25
+BASE-POWER: 26
 MP: 2
 COST: MP: 2
 IMG: s2
 
 INFO
 {
-(on_use) Perca 3 -SP
-(on_use) Aumente a Potency ou Count de um efeito negativo no alvo dessa Skill em +1 (quando possível)
+(on_use) Perca -5 de sanidade
+(on_use) Aumente a Stack ou Count de um efeito negativo no alvo dessa Skill em +1 (quando possível)
 }
 
 COIN
@@ -114,7 +113,8 @@ COIN
 {
 (on_hit) Aplique 1 @(Damage Down)
 (on_hit) Aplique 1 @(Clash Power Down)
-}
+(on_hit) Aplique 1 @(Defense Power Down)
+} 
 
 COIN
 {
@@ -124,6 +124,7 @@ COIN
 
 END
 {
+(scene_end) Aplique 1 @(Power Down) no alvo dessa Skill
 (scene_end) Aplique 2 @(Damage Down) no alvo dessa Skill
 }
 
@@ -132,15 +133,15 @@ END
 NAME: Crueldade... 
 SIN: lust
 DMG_TYPE: slash
-COIN-POWER: -12
-BASE-POWER: 30
+COIN-POWER: -20
+BASE-POWER: 36
 MP: 3
 COST: MP: 3
 IMG: s3
 
 INFO
 {
-(on_use) Perca -10 SP
+(on_use) Perca -20 de sanidade
 }
 
 COIN (u)
@@ -156,32 +157,32 @@ E-SKILLS
 
 S-PASSIVES
 
-PASSIVE (Sanidade Incerta)
+PASSIVE (Insanidade Controlada)
 {
 A sanidade dessa unidade não reduz para baixo de -40 por nenhum dos seguintes efeitos: 
-- Perda de sanidade por causa de Base Skills. 
-- Perda de sanidade por meio de passivas de suporte de aliados. 
-- Perda de sanidade por um aliado ter ficado Desestabilizado.\n
+- Perda de sanidade por causa de Base Skills
+- Perda de sanidade por meio de passivas de suporte de aliados
+- Perda de sanidade por um aliado ter ficado Desestabilizado\n
 
-Quando essa unidade tem sua sanidade reduzida para -45, mantenha a sanidade dessa unidade em -44 por essa cena, uma vez por combate. (※Esse efeito não se aplica ao uso de E.G.O Skills).
+Quando essa unidade tem sua sanidade reduzida para -45, mantenha a sanidade dessa unidade em -44 por essa cena e no início da próxima cena essa unidade recupera +4 de sanidade. Esse efeito ativa uma vez por combate
 }
 
 PASSIVE (Incoerência)
 {
-Você pode uma vez por cena reorganizar os recursos de pecado seus ou de um aliado conforme você preferir.\n
+Uma vez por cena você pode como uma ação livre reorganizar e converter os recursos de pecado seus e de um aliado\n
 
-Quando acertado aplique 1 @Consequence no atacante.\n
+Quando acertado aplique 5 @Consequence no atacante (Máx. 1x por atacante por cena)\n
 
-Uma vez por cena e por inimigo você pode negar a aplicação de um efeito negativo em você ou em um aliado (quando possível).
+Uma vez por cena você negar completamente a aplicação de qualquer efeito negativo em você ou aliado (quando possível)
 }
 
-PASSIVE (D-02-67)
+PASSIVE ([D-02-67] - Pibble?)
 {
-Quando um combate começa Pibble concede efeitos únicos para cada aliado:\n
-- **Leonard Boss**: Ganhe @(Important to Me).
-- **Axel Weber**: Ganhe 1 @(Defense Power Up) por todo o combate.
-- **Wuhan Xia**: Ganhe 20% da sua vida máxima de Shield fixo.
-- **Viktor Valenhardt**: Ganhe 5 @Hardblood.
+Quando um combate começa Pibble concede uma série de efeitos únicos para cada amiguinho:\n
+- **Leonard Boss**: Ganhe @(Important to Me)
+- **Axel Weber**: Ganhe 2 @(Defense Power Up) por todo o combate
+- **Wuhan Xia**: Ganhe 20% da sua vida máxima de Shield fixo
+- **Viktor Valenhardt**: Ganhe +5 @Hardblood Count e 2 @(Hardblood Armor [Viktor Valenhardt])
 - **Hana**: ...
 - **Saya**: ...
 - **Amélia Inshnikov**: ...
@@ -203,13 +204,18 @@ COST: mp: 0
 
 INFO
 {
-(on_use) Para cada 5 @Consequence no alvo, Base Power +1 (Máx. +4)
-(on_use) Perca -3 SP
+(on_use) Para cada 5 @Consequence no alvo, Base Power +1 (Máx. +6)
+(on_use) Perca -3 de sanidade
 }
 
 COIN
 {
 (on_evade) Aplique 1 @Consequence
+}
+
+END
+{
+(scene_end) Ganhe 1 @(Defense Power Up)
 }
 
 E-DEFENSE
