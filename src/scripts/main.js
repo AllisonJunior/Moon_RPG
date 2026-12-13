@@ -243,6 +243,27 @@ function buildEffectAssetPath(folder, imageName) {
     return new URL(assetPath, SCRIPT_BASE_URL).href;
 }
 
+let effectAssetIndexPromise;
+
+function loadEffectAssetIndex() {
+    if (!effectAssetIndexPromise) {
+        effectAssetIndexPromise = fetch(resolveScriptAssetPath("../../res/effects/index.json"), { cache: "no-cache" })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error("Não foi possível carregar o índice de imagens de efeitos.");
+                }
+                return response.json();
+            })
+            .then(assetIndex => Array.isArray(assetIndex) ? assetIndex : [])
+            .catch(error => {
+                effectAssetIndexPromise = null;
+                throw error;
+            });
+    }
+
+    return effectAssetIndexPromise;
+}
+
 async function resolveEffectImages(root = document) {
     const images = Array.from(root.querySelectorAll("img[data-effect-asset-name]"));
 
@@ -253,8 +274,7 @@ async function resolveEffectImages(root = document) {
     let assetIndex;
 
     try {
-        const response = await fetch(resolveScriptAssetPath("../../res/effects/index.json"), { cache: "no-cache" });
-        assetIndex = response.ok ? await response.json() : [];
+        assetIndex = await loadEffectAssetIndex();
     }
     catch (error) {
         assetIndex = [];
@@ -279,21 +299,28 @@ async function resolveEffectImages(root = document) {
         const effectFolder = decodeURIComponent(image.dataset.effectAssetFolder || "");
 
         const assetPath = assetByKey.get(normalizeEffectAssetLookup(effectName));
+        const fallbackPath = buildEffectAssetPath(effectFolder, effectName);
+        let resolvedPath = fallbackPath;
 
         if (assetPath) {
             const slashIndex = assetPath.lastIndexOf("/");
-            const assetFolder = slashIndex >= 0
-                ? assetPath.slice(0, slashIndex)
-                : effectFolder;
+            const assetFolder = slashIndex >= 0 ? assetPath.slice(0, slashIndex) : effectFolder;
             const assetName = slashIndex >= 0
                 ? assetPath.slice(slashIndex + 1).replace(/\.png$/i, "")
                 : assetPath.replace(/\.png$/i, "");
-
-            image.src = buildEffectAssetPath(assetFolder, assetName);
-            return;
+            resolvedPath = buildEffectAssetPath(assetFolder, assetName);
         }
 
-        image.remove();
+        image.loading = "lazy";
+        image.decoding = "async";
+        image.onerror = () => {
+            if (resolvedPath !== fallbackPath && image.src !== fallbackPath) {
+                image.src = fallbackPath;
+                return;
+            }
+            image.remove();
+        };
+        image.src = resolvedPath;
     }));
 }
 
