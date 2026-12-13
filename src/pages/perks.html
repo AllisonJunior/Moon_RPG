@@ -14,12 +14,27 @@
 
 
 
-<body>
+<body class="perks-page">
        <button class="return_btn" onclick="nav('../../index.html')"></button>
        
        <div class="page_container">
 
              <div mkd-content="../../bd/perks.md" class="page-landing"></div>
+             <nav class="perks-tabs" role="tablist" aria-label="Categorias de perks">
+                    <button id="perks-tab-survival" type="button" role="tab" aria-selected="false" aria-controls="perks-panel-survival" data-perks-tab>Sobrevivência</button>
+                    <button id="perks-tab-lethal" type="button" role="tab" aria-selected="false" aria-controls="perks-panel-lethal" data-perks-tab>Letalidade</button>
+                    <button id="perks-tab-utilidade" type="button" role="tab" aria-selected="false" aria-controls="perks-panel-utilidade" data-perks-tab>Utilidade</button>
+             </nav>
+             <section id="perks-panel-survival" class="perks-tab-panel" role="tabpanel" aria-labelledby="perks-tab-survival" data-perks-panel>
+                    <div mkd-content="../../bd/perks/sobrevivência.md" class="page-landing"></div>
+             </section>            
+             <section id="perks-panel-lethal" class="perks-tab-panel" role="tabpanel" aria-labelledby="perks-tab-lethal" data-perks-panel>
+                    <div mkd-content="../../bd/perks/letalidade.md" class="page-landing"></div>
+             </section>             
+             <section id="perks-panel-utilidade" class="perks-tab-panel" role="tabpanel" aria-labelledby="perks-tab-utilidade" data-perks-panel>
+                    <div mkd-content="../../bd/perks/utilidade.md" class="page-landing"></div>
+             </section>
+             
              <div class="page-dynamic"></div>
 
              <button class = "btn" onclick="nav('../../index.html')">Voltar</button>

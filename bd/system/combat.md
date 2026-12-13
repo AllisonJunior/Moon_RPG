@@ -1,6 +1,7 @@
 # Regras Gerais do Combate
 
-Conforme explicado na introdução, o sistema Moon possui um grande foco em adaptar as diversas mecânicas do combate dinâmico de Limbus Company, onde, em outras palavras o sistema Moon possui um combate em que todas as suas escolhas possuem consequências diretas ou indiretas. 
+O sistema Moon tem como objetivo principal estabelecer um combate reativo e dinâmico baseado no universo dos jogos da Project Moon, em outras palavras, todas as suas escolhas possuem consequências futuras ou imediatas.
+
 
 <h3><img src="../../res/img/speed.png" alt="" style="display:inline-block; width:24px; height:24px; vertical-align:middle; margin-right:8px;">Speed</h3>
 Em todo início de uma cena todos os participantes do combate devem rolar a sua Speed, para definir quando irão agir, essa rolagem no caso dos jogadores é definida por meio da classe, também podendo ser aumentada com efeitos ou perks.

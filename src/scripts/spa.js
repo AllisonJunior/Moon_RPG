@@ -103,6 +103,7 @@
         await window.initCharsNavigation?.();
         await window.initMarkdownButtons?.();
         window.initSystemCombatSubsections?.();
+        window.initPerksTabs?.();
         window.initCharacterShowcaseSwap?.();
         window.initSectionTabs?.();
         window.initSkillSubmenu?.();

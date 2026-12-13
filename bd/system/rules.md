@@ -1,6 +1,7 @@
 # Regras Gerais
 
 - Todas as rolagens principais desse sistema como de costume são feitas utilizando um d10.
+- Nesse sistema não existe CA.
 - O combate é dividido em Cenas e Turnos, cenas se tratam da rotação de todos os turnos de um combate e o turno é a ação nessa cena de um personagem.
 - A ordem dos turnos é definida pela Speed de cada personagem que é rolada novamente todo início de cena.
 - Shield se trata de uma vida extra que um personagem possui e por padrão essa vida extra é removida todo fim de cena.

@@ -33,8 +33,8 @@ A destreza, reação e velocidade.
 
 <br>
 
-Nesse sistema os valores de atributos começam em +0 e vão até o máximo de +10. Na criação de personagem todos possuem um bônus de +8 pontos de atributos para serem distribuidos, a única restrição é que no início um atributo não pode ser aumentado acima de +5 com esses pontos iniciais.
+Nesse sistema os valores de atributos sempre começam em -2, e tem o valor máximo de +10 e valor mínimo de -10. 
 
-E além desses atributos únicos, todas as criaturas compartilham também de um atributo preferido, atributo esse que quando se é necessário fazer um teste é feito com vantagem.
+Na criação do personagem todos possuem um bônus de +15 pontos de atributo para distribuir, a única restrição sendo a proibição do aumento de um atributo para acima de +5 com tais pontos.
 
-Por fim vale-se ressaltar que conforme você sobe de nível, você ganha acesso a mais pontos de atributo.
+Após a distribuição dos pontos de atributo, você deverá escolher seu atributo preferido. Um atributo preferido indica que testes referentes ao mesmo são feitos com vantagem.

@@ -60,7 +60,7 @@
     "noUnderline": false
   },
   "E.G.O Resource Amp": {
-    "desc": "- Essa unidade ganha +1 recurso de pecado adicional ao utilizar Skills.\\n\n- Fim da cena: Reduza a Stack em 1, se a Stack for reduzida a 0 esse efeito expira.",
+    "desc": "Por essa cena: ganhe +1 recurso de pecado adicional ao utilizar Skills.",
     "type": "positive",
     "noUnderline": false
   },
@@ -380,7 +380,7 @@
     "noUnderline": false
   },
   "Paralyze": {
-    "desc": "Remova o bônus provindo de moedas das próximas X Skills.",
+    "desc": "As próximas X Skills perdem seus bônus provindos de moedas.",
     "type": "negative",
     "noUnderline": false
   },

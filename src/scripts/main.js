@@ -27,9 +27,9 @@ function scrollCharactersPageToTop() {
     if (!shell) return;
 
     const prefersReducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-    shell.scrollIntoView({
+    window.scrollTo({
+        top: 0,
         behavior: prefersReducedMotion ? "auto" : "smooth",
-        block: "start"
     });
 }
 
@@ -3064,6 +3064,49 @@ async function initMarkdownButtons() {
             await changeContent(path, kind);
         }
     }
+}
+
+function initPerksTabs() {
+
+    const perksPage = document.querySelector(".perks-page");
+    const tabs = Array.from(perksPage?.querySelectorAll("[data-perks-tab]") || []);
+    const panels = Array.from(perksPage?.querySelectorAll("[data-perks-panel]") || []);
+
+    if (!perksPage || !tabs.length || !panels.length) {
+        return;
+    }
+
+    const selectTab = (selectedTab) => {
+        tabs.forEach((tab) => {
+            const isSelected = tab === selectedTab;
+            tab.setAttribute("aria-selected", String(isSelected));
+            tab.tabIndex = isSelected ? 0 : -1;
+        });
+
+        const selectedPanelId = selectedTab.getAttribute("aria-controls");
+        panels.forEach((panel) => {
+            panel.hidden = panel.id !== selectedPanelId;
+        });
+    };
+
+    tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => selectTab(tab));
+        tab.addEventListener("keydown", (event) => {
+            let nextIndex;
+
+            if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+            else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+            else if (event.key === "Home") nextIndex = 0;
+            else if (event.key === "End") nextIndex = tabs.length - 1;
+            else return;
+
+            event.preventDefault();
+            tabs[nextIndex].focus();
+            selectTab(tabs[nextIndex]);
+        });
+    });
+
+    selectTab(tabs.find(tab => tab.getAttribute("aria-selected") === "true") || tabs[0]);
 }
 
 function initSystemCombatSubsections() {
@@ -6919,6 +6962,7 @@ document.addEventListener(
         initCharacterShowcaseSwap();
         initMarkdownButtons();
         initSystemCombatSubsections();
+        initPerksTabs();
         initCharacterSkillVariantBadge();
         
         initSectionTabs();

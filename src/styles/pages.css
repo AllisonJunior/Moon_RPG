@@ -2584,6 +2584,63 @@ body.chars-page {
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
+.perks-page .perks-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 -1px;
+  position: relative;
+  z-index: 1;
+}
+
+.perks-page .perks-tabs button {
+  min-width: min(120px, 100%);
+  flex: 1 1 180px;
+  min-height: 40px;
+  padding: 8px 18px;
+  border: 1px solid rgba(74, 23, 96, 0.3);
+  border-radius: 7px 7px 0 0;
+  border-bottom-color: transparent;
+  background: #29103b;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.perks-page .perks-tabs button:hover:not([aria-selected="true"]) {
+  border-color: rgba(74, 23, 96, 0.7);
+  background: #4a1760;
+  transform: translateY(-1px);
+}
+
+.perks-page .perks-tabs button[aria-selected="true"] {
+  border-color: rgba(74, 23, 96, 0.4);
+  border-bottom-color: #4a1760;
+  background: #4a1760;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.perks-page .perks-tab-panel {
+  display: flow-root;
+  padding: 18px 22px;
+  border: 1px solid rgba(74, 23, 96, 0.4);
+  border-radius: 8px;
+  background: #dedbdc;
+}
+
+.perks-page .perks-tab-panel[hidden] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .perks-page .perks-tabs button {
+    transition: none;
+  }
+}
+
 .system-page .system-combat-subnav[hidden] {
   display: none;
 }
@@ -2684,6 +2741,10 @@ body.chars-page {
 .page_container:has(> .btn) > .btn {
   flex: 0 0 auto;
   margin: auto auto 0;
+}
+
+body.perks-page .page_container > .btn {
+  margin-top: 48px;
 }
 
 .page_container .btn:hover {

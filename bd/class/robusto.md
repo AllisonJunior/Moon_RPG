@@ -6,23 +6,20 @@
 ---
 
 #### Vida
-<p style="margin-top: 10px; ">(Fortitude x 2) + (Nível x 5) + (Nível + 55)</p>
+<p style="margin-top: 10px; ">(Nível + 100) + (Nível x 5) + (Fortitude x 3)</p>
 
 #### Stagger
 <p style="margin-top: 10px; ">Vida / 5 (arredondado para cima)</p>
 
-#### CA
-<p style="margin-top: 10px; ">4</p>
-
 #### Speed
-<p style="margin-top: 10px; ">1d4 + Justice</p>
+<p style="margin-top: 10px; ">1d4 + Justiça</p>
 
 #### Movimento
-<p style="margin-top: 10px; ">30 feet</p>
+<p style="margin-top: 10px; ">35 feet</p>
 
 ---
 
 #### Resistências
-<p style="margin-top: 10px; ">Todas as suas resistências possuem o modificador **Normal**.</p>
+<p style="margin-top: 10px; ">Duas possuem **Normal** e uma **Vulnerável**.</p>
 
 ---

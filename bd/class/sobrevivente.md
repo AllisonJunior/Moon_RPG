@@ -6,19 +6,16 @@
 ---
 
 #### Vida
-<p style="margin-top: 10px; ">(Fortitude x 3) + (Nível x 5) + 50</p>
+<p style="margin-top: 10px; ">100 + (Fortitude x 3) + (Nível x 5)</p>
 
 #### Stagger
 <p style="margin-top: 10px; ">Vida / 2 (arredondado para baixo)</p>
 
-#### CA
-<p style="margin-top: 10px; ">7</p>
-
 #### Speed
-<p style="margin-top: 10px; ">1d8 + Justice</p>
+<p style="margin-top: 10px; ">1d8 + Justiça</p>
 
 #### Movimento
-<p style="margin-top: 10px; ">45 feet</p>
+<p style="margin-top: 10px; ">50 feet</p>
 
 ---
 
