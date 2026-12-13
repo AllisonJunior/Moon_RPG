@@ -40,7 +40,7 @@
     "noUnderline": false
   },
   "Responsibility": {
-    "desc": "- Clash Power +1.\\n\n- Final Power +2.\\n\n- Cause e sofra +50% de dano.\\n\\n\n\nc(#FF0000){~Que votre volonté soit faite... ma dame...~}",
+    "desc": "- Cause e sofra +25% de dano.\\n\n- Clash Power +1.\\n\n- Final Power +2.\\n\\n\n\nc(#FF0000){~Que votre volonté soit faite... ma dame...~}",
     "type": "negative",
     "noUnderline": false
   },
@@ -230,7 +230,7 @@
     "noUnderline": false
   },
   "Returning Bloodlust": {
-    "desc": "- Cause e sofra +25% de dano de Bloodfiends.\\n\n- Fim do turno: Ganhe 5 Bleed.\\n\n- Fim da cena: Ative o Bleed em si, então reduza o Count em 1.\\n\\n\n\nc(#FF0000){~Qui... je suis... █████████ parce que... tu m'as laissé...~}",
+    "desc": "- Cause e sofra +25% de dano.\\n\n- Fim do turno: ganhe 10 Bleed.\\n\n- Fim da cena: ative o Bleed em si, então reduza o Count em 1.\\n\\n\n\nc(#FF0000){~Qui... je suis... █████████ parce que... tu m'as laissé...~}",
     "type": "negative",
     "noUnderline": false
   },
@@ -254,23 +254,23 @@
     "type": "positive",
     "noUnderline": false
   },
+  "Charge": {
+    "desc": "- Valor máximo: Stack 10, Count 20.\\n\n- Recurso consumido por certas Skills para ativar efeitos adicionais.\\n\n- Fim da cena: Count é reduzido em 1.",
+    "type": "positive",
+    "noUnderline": false
+  },
+  "Hardblood": {
+    "desc": "- Charge único.\\n\n- Valor máximo: Stack 5, Count 10.\\n\n- Cause +(Stack x 10)% de dano.\\n\n- Ao acertar um ataque com uma Attack Skill, recupere 10% do dano causado de Vida (Máx. 45).\\n\\n\n\nc(#FF0000){~De tous ceux qui la suivaient... seul lui... celui à qui elle avait donné son cœur... est resté.~}",
+    "type": "positive",
+    "noUnderline": false
+  },
   "Vigor": {
     "desc": "Por esta cena, movimento máximo aumentado em +(Stack * 5) feet.\n",
     "type": "positive",
     "noUnderline": false
   },
-  "Hardblood": {
-    "desc": "- Valor máximo: 15.\\n\n- Recurso consumido por Skills para ativar habilidades e efeitos únicos.\\n\\n\n\nc(#FF0000){~De tous ceux qui la suivaient... seul lui... celui à qui elle avait donné son cœur... est resté.~}",
-    "type": "positive",
-    "noUnderline": false
-  },
   "Hardblood Armor [Viktor Valenhardt]": {
-    "desc": "- Início da cena: Ganhe (Stack x 5) de Shield.\\n\n- Fim da cena: Stack é reduzida em 1.\\n\\n\n\nc(#FF0000){~Me voici... ma dame... votre bouclier.~}\n \n ",
-    "type": "positive",
-    "noUnderline": false
-  },
-  "Charge": {
-    "desc": "- Recurso consumido por certas Skills para ativar efeitos adicionais.\\n\n- Fim da cena: Count é reduzido em 1.",
+    "desc": "- Início da cena: ganhe (Stack x 5) de Shield.\\n\n- Fim da cena: Stack é reduzida em 1.\\n\\n\n\nc(#FF0000){~Me voici... ma dame... votre bouclier.~}\n \n ",
     "type": "positive",
     "noUnderline": false
   },

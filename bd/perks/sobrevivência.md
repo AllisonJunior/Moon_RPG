@@ -23,4 +23,4 @@ Ao entrar em Stagger ganha 5 @Protection nesta e na próxima cena
 A reação de Evade é reusada enquanto não falhar no teste
 
 ### Resistência Lendária
-Você perde 50 pontos de vida máxima mas em troca passa a sofrer -20% de dano de um dos seguintes efeitos: @Bleed, @Rupture, @Burn.
+Você perde 50 pontos de vida máxima mas em troca passa a sofrer -20% de dano de um dos seguintes efeitos: @Bleed, @Rupture, @Burn (arredondado para baixo).

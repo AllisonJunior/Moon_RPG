@@ -51,8 +51,7 @@ COST: MP: 0
 
 COIN
 {
-(on_hit) Aplique 2 @Bleed
-(on_hit) Aplique +1 @Bleed Count
+(on_hit) Aplique +2 @Bleed Count
 }
 
 E-WEAPONS
@@ -72,7 +71,7 @@ IMG: s1
 
 INFO
 {
-(on_use) Consuma até 50 @Bloodfeast e ganhe 1 @Hardblood para cada 10 @Bloodfeast consumido
+(on_use) Consuma até 50 @Bloodfeast e ganhe +1 @Hardblood Count para cada 10 @Bloodfeast consumido
 }
 
 COIN
@@ -83,6 +82,7 @@ COIN
 COIN
 {
 (on_hit) Aplique 2 @Bleed
+(on_hit) Com 3+ @Hardblood, aplique 2 @Bleed
 }
 
 ---
@@ -104,7 +104,8 @@ INFO
 COIN (u)
 {
 @(Unbreakable Coin)
-(on_hit) Aplique +5 @Bleed Count
+(on_hit) Aplique +4 @Bleed Count
+(on_hit) Com 2+ @Hardblood, aplique +2 @Bleed Count
 }
 
 ---
@@ -120,8 +121,8 @@ IMG: s3
 
 INFO
 {
-(on_use) Consuma até 50 @Bloodfeast e ganhe 1 @Hardblood para cada 10 @Bloodfeast consumido
-(on_use) Com 10+ @Hardblood você pode converter essa Skill para ~████████ Variant Blood Arts 17: Pièces Séparées~
+(on_use) Consuma até 50 @Bloodfeast e ganhe +1 @Hardblood Count para cada 10 @Bloodfeast consumido
+(on_use) Com 4 @Hardblood e 5+ @Hardblood Count você pode converter essa Skill para ~████████ Variant Blood Arts 17: Pièces Séparées~
 }
 
 COIN
@@ -155,6 +156,7 @@ IMG: s3-2
 INFO
 {
 (on_use) Se o alvo tiver @Bleed, Final Power +2
+(on_use) Consuma todo @Hardblood Count, para cada @Hardblood consumido essa Skill causa +10% de dano
 }
 
 COIN (u)
@@ -183,8 +185,7 @@ COIN (u)
 
 END
 {
-(skill_end) Consuma todo o @Hardblood, para cada 2 @Hardblood consumido ganhe 1 @(Hardblood Armor [Viktor Valenhardt]) (arredondado para baixo)
-(skill_end) Se o alvo for derrotado, aplique 5 @Bleed e +1 @Bleed Count em todos os inimigos
+(skill_end) Para cada @Hardblood Count consumido ganhe 1 @(Hardblood Armor [Viktor Valenhardt])
 }
 
 
@@ -196,31 +197,31 @@ S-PASSIVES
 
 PASSIVE (Bloodfiend)
 {
-**Início do Combate:** Ganhe 5 @(Hardblood Armor [Viktor Valenhardt]).\n
+**Início do Combate:** Ganhe 5 @(Hardblood Armor [Viktor Valenhardt]) e 1 @(Clash Power Up)\n
  
 Durante um combate os seguintes efeitos são ativados:
-- Ao derrotar um inimigo ganhe 2 @Hardblood.
-- Ao acertar um ataque com uma Attack Skill recupere vida igual a @Hardblood.
-- Ao sofrer um ataque unilateral utilize ~Perdition Silencieuse~ (Máx. 1x por cena). 
-- Sofra -20% de dano de @Bleed (arredondado para baixo).
+- Sofra -40% de dano de @Bleed (arredondado para baixo)
+- Ao derrotar um inimigo ganhe +5 @Hardblood Count
+- Ao ganhar @Hardblood Count excedente ganhe no lugar 5 Shield fixo
+- Ao sofrer um ataque unilateral utilize ~Perdition Silencieuse~ (Máx. 1x por cena)
 }
 
 PASSIVE (Memória Quebrada)
 {
-**Início do Combate:** Ganhe @(Returning Bloodlust).\n
+**Início do Combate:** Ganhe @(Returning Bloodlust)\n
 
-Essa unidade não pode ter seus pontos de vida reduzidos para abaixo de 1 por causa de @Bleed.\n
+Essa unidade não pode ter seus pontos de vida reduzidos para abaixo de 1 por causa de @Bleed\n
 
-Se algum aliado for colocado em Stagger ou no estado Desestabilizado ganhe @Responsibility.\n
+Se algum aliado for colocado em Stagger ou no estado Desestabilizado ganhe @Responsibility\n
 
-Uma vez por cena desde que essa unidade tenha alcance, a mesma pode realizar um ataque base com prioridade sobre qualquer ação do turno como uma ação livre.\n 
+Uma vez por cena desde que essa unidade tenha alcance, a mesma pode realizar um ataque base com prioridade sobre qualquer ação do turno como uma ação livre\n 
 
-Se █████████ estiver em campo perca @(Returning Bloodlust) e ganhe ██████████████. Após o fim desse combate, essa passiva é reescrita.
+Se █████████ estiver em campo perca @(Returning Bloodlust) e ganhe ██████████████
 }
 
 PASSIVE (Resistência Lendária)
 {
-Ao ter seus pontos de vida reduzidos a 0 os fixe em 1 pela cena, no início da próxima cena recupere 50% da sua vida máxima (arredondado para cima) e ganhe Shield fixo igual a 20% da sua vida máxima (arredondado para cima) também purificando todos os efeitos negativos removiveis em si.
+Ao ter seus pontos de vida reduzidos a 0 os fixe em 1 pela cena, no início da próxima cena recupere 50% da sua vida máxima (arredondado para cima) e ganhe Shield fixo igual a 20% da sua vida máxima (arredondado para cima) também purificando todos os efeitos negativos removiveis em si
 }
 
 E-PASSIVES

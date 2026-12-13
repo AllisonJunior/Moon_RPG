@@ -5,6 +5,7 @@
 @Armor
 @Poise
 @Haste
+@Charge
 @(E.G.O Resource Amp)
 @(Crit Dmg Up)  
 @(HP Healing Up)

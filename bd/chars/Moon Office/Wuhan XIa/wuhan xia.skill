@@ -180,29 +180,29 @@ S-PASSIVES
 
 PASSIVE (Um Mero Cachecol...)
 {
-**Início do combate:** Se c(#FFA500){Moon Office Fixer - Saya} ou ████████████████████ estiver em campo ganhe @(Berserker [Wuhan Xia]). Esse efeito não ativa caso o combate comece com qualquer uma das duas desestabilizadas.\n
+**Início do combate:** Se c(#FFA500){Moon Office Fixer - Saya} ou ████████████████████ estiver em campo ganhe @(Berserker [Wuhan Xia]). Esse efeito não ativa caso o combate comece com qualquer uma das duas desestabilizadas\n
 
-Uma vez por combate ao atingir 25% ou menos da sua vida máxima ganhe 2 @(Power Up) e 1 @(Clash Power Up) por todo o combate.\n
+Uma vez por combate ao atingir 25% ou menos da sua vida máxima ganhe 2 @(Power Up) e 1 @(Clash Power Up) por todo o combate\n
 }
 
 PASSIVE (Monstro [怪物])
 {
-**Início do Combate:** Ganhe Shield fixo igual a 10% da sua vida máxima.\n
+**Início do Combate:** Ganhe Shield fixo igual a 10% da sua vida máxima\n
 
-No início do seu turno ganhe Shield fixo igual a sua (Fortitude + 5).\n
+No início do seu turno ganhe Shield fixo igual a sua (Fortitude + 5)\n
 
-No fim da cena em que @(Strider [Wu]) e @Linebreaker chegam a seu valor máximo, ganhe @(Berserker [Wuhan Xia]). Caso você tenha ganho @(Berserker [Wuhan Xia]) por outros meios, ganhe no lugar 50 Shield fixo.\n
+No fim da cena em que @(Strider [Wu]) e @Linebreaker chegam a seu valor máximo, ganhe @(Berserker [Wuhan Xia]). Caso você tenha ganho @(Berserker [Wuhan Xia]) por outros meios, ganhe no lugar 50 Shield fixo\n
 
 Durante um combate os seguintes efeitos são ativados:
-- Ao aplicar @(Deathrite [Concussion]) ganhe 1 Shield fixo.
-- Ao ativar @(Tremor Burst) ganhe 2 Shield fixo.
-- Ao ganhar @(Strider [Wu]) ou @Linebreaker excedente, ganhe 2 Shield fixo.
-- Ao ser acertado ainda com Shield, aplique +1 @Tremor Count e +1 @Rupture Count no atacante.
+- Ao aplicar @(Deathrite [Concussion]) ganhe 1 Shield fixo
+- Ao ativar @(Tremor Burst) ganhe 2 Shield fixo
+- Ao ganhar @(Strider [Wu]) ou @Linebreaker excedente, ganhe 2 Shield fixo
+- Ao ser acertado ainda com Shield, aplique +1 @Tremor Count e +1 @Rupture Count no atacante
 }
 
 PASSIVE (Heishou - Filial Wu)
 { 
-Sofra -20% de dano de @Rupture e a quantidade aumentada da Marca de Stagger por @Tremor é reduzida em 30% (ambos arredondados para baixo).
+Sofra -20% de dano de @Rupture e a quantidade aumentada da Marca de Stagger por @Tremor é reduzida em 30% (ambos arredondados para baixo)
 }
 
 E-PASSIVES
