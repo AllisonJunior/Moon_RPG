@@ -62,7 +62,7 @@
             link.rel = "stylesheet";
             // A relative href would be resolved below /index.html/Personagens
             // after navigation. Resolve it from the app root instead.
-            link.href = new URL("src/styles/pages.css", appBaseUrl()).href;
+            link.href = new URL("src/styles/pages.css?v=20261213-perks", appBaseUrl()).href;
             document.head.appendChild(link);
         }
         if (!link) return Promise.resolve();
