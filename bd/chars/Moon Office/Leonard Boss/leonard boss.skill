@@ -169,9 +169,11 @@ Quando essa unidade tem sua sanidade reduzida para -45, mantenha a sanidade dess
 
 PASSIVE (Incoerência)
 {
+Quando acertado aplique 5 @Consequence no atacante (Máx. 1x por atacante por cena)\n
+
 Uma vez por cena você pode como uma ação livre reorganizar e converter os recursos de pecado seus e de um aliado\n
 
-Quando acertado aplique 5 @Consequence no atacante (Máx. 1x por atacante por cena)\n
+Uma vez por cena você pode aumentar a aplicação de um efeito em campo em +1 (quando possível)\n
 
 Uma vez por cena você negar completamente a aplicação de qualquer efeito negativo em você ou aliado (quando possível)
 }
