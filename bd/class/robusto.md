@@ -20,6 +20,6 @@
 ---
 
 #### Resistências
-<p style="margin-top: 10px; ">Duas possuem **Normal** e uma **Vulnerável**.</p>
+<p style="margin-top: 10px; ">Todas são <b>Normal<b></p>
 
 ---
