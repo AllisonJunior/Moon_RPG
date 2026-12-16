@@ -6,7 +6,7 @@
 ---
 
 #### Vida
-<p style="margin-top: 10px; ">(Nível + 100) + (Nível x 5) + (Fortitude x 3)</p>
+<p style="margin-top: 10px; ">(Nível + 620) + (Nível x 5) + (Fortitude x 5)</p>
 
 #### Stagger
 <p style="margin-top: 10px; ">Vida / 5 (arredondado para cima)</p>
