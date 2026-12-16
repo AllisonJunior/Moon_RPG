@@ -257,6 +257,7 @@ Durante um combate os seguintes benefícios são ativados:
 - No início de uma cena ganhe Shield igual a 10% da sua vida máxima
 - Você sofre -15% de dano de ataques unilaterais
 - No fim da cena em que você entrar em Stagger recupere-se da Stagger (com exceção de Staggers forçadas)
+- Ao sofrer um ataque unilateral utilize Evasão Necessária (Máx. 1x por cena)
 - Se um alvo atacado por você estiver prestes a perder @Sinking, você pode consumir nele 2 @Bristle para aplicar +3 @Sinking Count (Máx. 1x por alvo por cena)
 }
 
@@ -265,7 +266,7 @@ PASSIVE (Indiferença)
 Sua sanidade não pode ser reduzida por efeitos negativos como @Sinking, você sofre dano no lugar\n
 
 Caso essa unidade seja a única em pé no campo: 
-- Ganhe acesso a Attack Skill ~Execução~
+- Ganhe acesso a Attack Skill Execução
 - O custo de MP de todas as Attack Skills é reduzido em 1\n
 
 Os efeitos acima ativam independente da condicional caso c(#FFA500){Moon Office Fixer - Saya} ou c(#FFA500){Moon Office Fixer - Hana} fiquem desestabilizadas ou o mesmo desapareça
