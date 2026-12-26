@@ -12,7 +12,7 @@ No sistema Moon só existem dois tipos de ações: Ativas e Reativas. Por padrã
 <h3><img src="../../res/img/stagger.png" alt="" style="display:inline-block; width:24px; height:24px; vertical-align:middle; margin-right:8px;">Stagger</h3>
 A maioria das criaturas irão possuir um ou mais marcas na sua vida que são nomeadas de "Marcas de Stagger" que de forma resumida representam a sua estabilidade. Quando uma criatura sofre dano além dessa marcação a mesma fica em Stagger pelo turno que isso aconteceu e o próximo, tendo todas as suas resistências alteradas para Vulnerável (2.0x) e sendo impossibilitada de agir. Para jogadores essa regra a escolha do mestre pode ser limitada somente a alteração das resistências. 
 
-<h3><img src="../../res/effects/immobilized.png" alt="" style="display:inline-block; width:24px; height:24px; vertical-align:middle; margin-right:8px;">Immobilized</h3>
+<h3><img src="../../res/effects/Immobilized.png" alt="" style="display:inline-block; width:24px; height:24px; vertical-align:middle; margin-right:8px;">Immobilized</h3>
 Quando uma criatura tem seus pontos de vida reduzidos a 0, a mesma fica imobilizada, não podendo agir. Enquanto nesse estado se a mesma for acertada um total de três vezes por ataques ela morre, note que a contagem desses ataques só se recupera com um descanso longo.
 
 <h3><img src="../../res/img/sanity.png" alt="" style="display:inline-block; width:24px; height:24px; vertical-align:middle; margin-right:8px;">Sanidade (SP)</h3>
