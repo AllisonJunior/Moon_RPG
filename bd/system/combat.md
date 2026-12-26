@@ -12,6 +12,9 @@ No sistema Moon só existem dois tipos de ações: Ativas e Reativas. Por padrã
 <h3><img src="../../res/img/stagger.png" alt="" style="display:inline-block; width:24px; height:24px; vertical-align:middle; margin-right:8px;">Stagger</h3>
 A maioria das criaturas possuem uma ou mais marcações na sua vida, essas marcações são conhecidas como Marcas de Stagger. Quando uma criatura sofre dano além dessa marcação ele fica em Stagger pelo turno que isso aconteceu e o próximo. Uma criatura em Stagger tem todas as suas resistência alteradas para Vulnerável (2.0x) e não pode agir. Mas jogadores que entrarem em Stagger poderão ainda agir, só que: Todas as suas rolagens são feitas com desvantagem, seu movimento é reduzido pela metade e as suas ações são reduzidas pela metade (arredondado para cima).
 
+<h3><img src="../../res/effects/immobilized.png" alt="" style="display:inline-block; width:24px; height:24px; vertical-align:middle; margin-right:8px;">Immobilized</h3>
+Quando uma criatura tem seus pontos de vida reduzidos a 0, a mesma fica imobilizada, não podendo agir. Enquanto nesse estado se a mesma for acertada um total de três vezes por ataques ela morre, note que a contagem desses ataques só se recupera com um descanso longo.
+
 <h3><img src="../../res/img/sanity.png" alt="" style="display:inline-block; width:24px; height:24px; vertical-align:middle; margin-right:8px;">Sanidade (SP)</h3>
 Uma das principais mecânicas utilizadas no combate, a sanidade é responsável por determinar a probabilidade de rolar cara ou coroa em moedas das Skills do Kit de personagens, também sendo um recurso consumido para ativar E.G.O. Seu valor máximo sendo 45 e seu valor minímo sendo -45, seguindo a fórmula:
 

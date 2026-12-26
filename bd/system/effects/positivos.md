@@ -2,7 +2,6 @@
 <div class="effects_column" title="Gerais">
 
 @Protection
-@Armor
 @Poise
 @Haste
 @Charge
