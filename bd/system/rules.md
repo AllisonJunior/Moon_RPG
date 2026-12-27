@@ -6,6 +6,7 @@
 - A ordem dos turnos é definida pela Speed de cada personagem que é rolada novamente todo início de cena.
 - Shield se trata de uma vida extra que um personagem possui e por padrão essa vida extra é removida todo fim de cena.
 - Em um acerto crítico a arma base causa dano máximo junto de um bônus de +25%.
+- Por padrão tudo que resultar em valores quebrados será arredondado para baixo, a não ser que se diga o contrário.
 - Nesse sistema existem três tipos de dano base: Cortante, Perfurante e Esmagante; Consequentemente cada personagem também possui diferentes resistências a esses danos: Imune, Resistente, Normal e Vulnerável.
 - O cálculo de dano sempre é arredondado para baixo.
 - Cada personagem possui quatro atributos únicos com cada personagem possuindo um atributo preferido (rolagem com vantagem).

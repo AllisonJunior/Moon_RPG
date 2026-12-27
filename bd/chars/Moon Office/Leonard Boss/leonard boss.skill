@@ -43,6 +43,7 @@ S-WEAPONS
 
 NAME: Serra Circular
 SIN: gluttony
+FLAVOR: Base Weapon
 IMG: weapon
 DMG: 1d10 + Temperância ou Justiça [5 feet]
 DMG_TYPE: slash
@@ -182,7 +183,7 @@ PASSIVE ([D-02-67] - Pibble?)
 {
 Quando um combate começa Pibble concede uma série de efeitos únicos para cada amiguinho:\n
 - **Leonard Boss**: Ganhe @(Important to Me)
-- **Axel Weber**: Ganhe 2 @(Defense Power Up) por todo o combate
+- **Axel Weber**: Ganhe 1 @(Defense Power Up) por todo o combate
 - **Wuhan Xia**: Ganhe 20% da sua vida máxima de Shield fixo
 - **Viktor Valenhardt**: Ganhe +5 @Hardblood Count e 2 @(Hardblood Armor [Viktor Valenhardt])
 - **Hana**: ...
@@ -200,8 +201,8 @@ NAME: Hehehehe...
 TYPE: evade
 SIN: wrath
 IMG: evade
-COIN-POWER: -13
-BASE-POWER: 15
+COIN-POWER: -15
+BASE-POWER: 18
 COST: mp: 0
 
 INFO
@@ -266,22 +267,19 @@ S-SANITY
 
 SANITY_EFFECTS
 {
-**✪ Efeitos de Pânico**
-Todas as suas rolagens são feitas com vantagem.
+**※ Efeitos de Pânico**
+Todas as suas rolagens são feitas com desvantagem.
 }
 
 SANITY_INCREASE
 {
-- Ao perder um Clash +3 SP.
-- Quando um aliado sofre Stagger +5 SP.
+※ Ao perder um clash ganhe +4 de sanidade
 }
 
 SANITY_DECREASE
 {
-- Ao ganhar um Clash -3 SP.
-- Ao acertar um ataque -2 SP.
-- Quando um inimigo é derrotado -10 SP.
-- Quando um aliado é Desestabilizado -20 SP.
+※ Ao ganhar um clash perca -3 de sanidade
+※ Ao acertar um ataque perca -2 de sanidade
 }
 
 E-SANITY

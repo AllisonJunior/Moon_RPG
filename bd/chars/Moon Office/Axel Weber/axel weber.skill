@@ -265,13 +265,7 @@ PASSIVE (Indiferença)
 {
 Sua sanidade não pode ser reduzida por efeitos negativos como @Sinking, você sofre dano no lugar\n
 
-Caso essa unidade seja a única em pé no campo: 
-- Ganhe acesso a Attack Skill Execução
-- O custo de MP de todas as Attack Skills é reduzido em 1\n
-
-Os efeitos acima ativam também sobre as seguintes condições: 
-- c(#FFA500){Saya} ou c(#FFA500){Hana} ficarem imobilizadas
-- Essa unidade tenha desaparecido do campo de batalha
+Caso essa unidade seja a única em pé no campo de batalha ou esteja em seu modo furtivo, ganhe acesso a Attack Skill Execução
 }
 
 E-PASSIVES
@@ -351,22 +345,19 @@ S-SANITY
 
 SANITY_EFFECTS
 {
-**✪ Efeitos de Pânico**
+**※ Efeitos de Pânico**
 Todas as suas rolagens são feitas com desvantagem.
 }
 
 SANITY_INCREASE
 {
-- Ao ganhar um Clash +3 SP.
-- Ao acertar um ataque +2 SP.
-- Quando um inimigo é derrotado +10 SP.
+※ Ao ganhar um clash ganhe +3 de sanidade
+※ Ao acertar um ataque ganhe +2 de sanidade
 }
 
 SANITY_DECREASE
 {
-- Ao perder um Clash -2 SP.
-- Quando um aliado sofre Stagger -5 SP.
-- Quando um aliado é Desestabilizado -20 SP.
+※ Ao perder um clash perca -4 de sanidade
 }
 
 E-SANITY

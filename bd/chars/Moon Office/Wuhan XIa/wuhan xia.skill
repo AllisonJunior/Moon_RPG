@@ -180,7 +180,7 @@ S-PASSIVES
 
 PASSIVE (Um Mero Cachecol...)
 {
-**Início do combate:** Se c(#FFA500){Moon Office Fixer - Saya} ou ████████████████████ estiver em campo ganhe @(Berserker [Wuhan Xia]). Esse efeito não ativa caso o combate comece com qualquer uma das duas desestabilizadas\n
+**Início do combate:** Se c(#FFA500){Moon Office Fixer - Saya} ou ████████████████████ estiver em campo ganhe @(Berserker [Wuhan Xia]). Esse efeito não ativa caso o combate comece com qualquer uma das duas imobilizadas\n
 
 Uma vez por combate ao atingir 25% ou menos da sua vida máxima ganhe 2 @(Power Up) e 1 @(Clash Power Up) por todo o combate\n
 }
@@ -202,7 +202,7 @@ Durante um combate os seguintes efeitos são ativados:
 
 PASSIVE (Heishou - Filial Wu)
 { 
-Sofra -20% de dano de @Rupture e a quantidade aumentada da Marca de Stagger por @Tremor é reduzida em 30% (ambos arredondados para baixo)
+Sofra -20% de dano de @Rupture e a quantidade aumentada da Marca de Stagger por @Tremor é reduzida em 30%
 }
 
 E-PASSIVES
@@ -278,22 +278,19 @@ S-SANITY
 
 SANITY_EFFECTS
 {
-**✪ Efeitos de Pânico**
+**※ Efeitos de Pânico**
 Todas as suas rolagens são feitas com desvantagem.
 }
 
 SANITY_INCREASE
 {
-- Ao ganhar um Clash +3 SP.
-- Ao acertar um ataque +2 SP.
-- Quando um inimigo é derrotado +10 SP.
+※ Ao ganhar um clash ganhe +3 de sanidade
+※ Ao acertar um ataque ganhe +2 de sanidade
 }
 
 SANITY_DECREASE
 {
-- Ao perder um Clash -2 SP.
-- Quando um aliado sofre Stagger -5 SP.
-- Quando um aliado é Desestabilizado -20 SP.
+※ Ao perder um clash perca -4 de sanidade
 }
 
 E-SANITY

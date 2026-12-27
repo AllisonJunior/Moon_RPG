@@ -200,7 +200,7 @@ PASSIVE (Bloodfiend)
 **Início do Combate:** Ganhe 5 @(Hardblood Armor [Viktor Valenhardt]) e 1 @(Clash Power Up)\n
  
 Durante um combate os seguintes efeitos são ativados:
-- Sofra -40% de dano de @Bleed (arredondado para baixo)
+- Sofra -40% de dano de @Bleed
 - Ao derrotar um inimigo ganhe +5 @Hardblood Count
 - Ao ganhar @Hardblood Count excedente ganhe no lugar 5 Shield fixo
 - Ao sofrer um ataque unilateral utilize ~Perdition Silencieuse~ (Máx. 1x por cena)
@@ -310,22 +310,19 @@ S-SANITY
 
 SANITY_EFFECTS
 {
-**✪ Efeitos de Pânico**
+**※ Efeitos de Pânico**
 Todas as suas rolagens são feitas com desvantagem.
 }
 
 SANITY_INCREASE
 {
-- Ao ganhar um Clash +3 SP.
-- Ao acertar um ataque +2 SP.
-- Quando um inimigo é derrotado +10 SP.
+※ Ao ganhar um clash ganhe +3 de sanidade
+※ Ao acertar um ataque ganhe +2 de sanidade
 }
 
 SANITY_DECREASE
 {
-- Ao perder um Clash -2 SP.
-- Quando um aliado sofre Stagger -5 SP.
-- Quando um aliado é Desestabilizado -20 SP.
+※ Ao perder um clash perca -4 de sanidade
 }
 
 E-SANITY
