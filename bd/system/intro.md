@@ -2,7 +2,7 @@
 
 O sistema Moon é baseado completamente no universo dos jogos e novels da Project Moon, tendo um foco não só narrativo mas também no combate, que é completamente baseado no Limbus Company, traduzindo diversas mecânicas para um TTRPG, como os efeitos e skills.
 
-E devido a limitações na atual iteração do sistema, se é relevante ressaltar que o Kit de personagens são criados em conjunto com o Mestre, pois a padronização das regras de criação desses detalhes é um processo inviável para mim no momento, dito isso na página de "Personagens" estarão listadas todas os personagens da mesa de RPG Moon Office, com os Kits prontos daqueles que já foram enfrentados ou que poderão servir como exemplo, no design de Kits de personagens.
+Devido as muitas mecânicas presentes no sistema, se é relevante ressaltar que para melhor aproveitamento do mesmo se recomenda a utilização do sistema disponível em (link a ser adicionado) em conjunto do Foundry VTT, e que é atualizado constantemente. 
 
 # Criação do Personagem
 
