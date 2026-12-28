@@ -5,7 +5,8 @@
     "children": [
       {
         "label": "Axel Weber",
-        "target": "axel weber.skill"
+        "target": "axel weber.skill",
+        "default": true
       },
       {
         "label": "Wuhan Xia",

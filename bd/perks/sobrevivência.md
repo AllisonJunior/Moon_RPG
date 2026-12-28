@@ -14,13 +14,13 @@ No início de um combate ganhe Shield fixo igual a 20% da sua vida máxima
 No início de cenas ímpares ganhe 2 @(Defense Power Up) e em cenas pares ganhe 2 @Protection
 
 ### Regenerar
-No fim de uma cena recupere (8d10 + Temperância) de Vida
+No fim de uma cena recupere (4d8 + (Temperância x 2)) de Vida
 
 ### Analgésico Simplório
-Ao entrar em Stagger ganha 5 @Protection nesta e na próxima cena
+Ao entrar em Stagger ganhe 5 @Protection nesta e na próxima cena
 
 ### Evasão Definitiva
 A reação de Evade é reusada enquanto não falhar no teste
 
 ### Resistência Lendária
-Você perde 50 pontos de vida máxima mas em troca passa a sofrer -20% de dano de um dos seguintes efeitos: @Bleed, @Rupture, @Burn (arredondado para baixo).
+Você perde 50 pontos de vida máxima mas em troca passa a sofrer -20% de dano de um dos seguintes efeitos: @Bleed, @Rupture, @Burn
