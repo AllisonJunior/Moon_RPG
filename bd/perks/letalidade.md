@@ -1,5 +1,5 @@
 ### Deteriorar Sanidade
-Uma vez por cena ao acertar um ataque, reduza a sanidade do alvo principal em 5, alvos sem sanidade ou em pânico sofrem (5 x Prudência) de dano
+Uma vez por cena ao acertar um ataque, reduza a sanidade do alvo principal em 5, alvos sem sanidade ou em pânico sofrem (5 x Prudência (Mín. 1)) de dano
 
 ### Acentuação de Dor
 Uma vez por cena ao acertar um ataque, ative um efeito negativo no alvo (quando possível)

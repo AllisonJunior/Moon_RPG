@@ -10,9 +10,6 @@ Uma vez por combate você pode reduzir o dano sofrido de um ataque em 95%
 ### Proteção Soberba
 No início de um combate ganhe Shield fixo igual a 20% da sua vida máxima
 
-### Metronome
-No início de cenas ímpares ganhe 2 @(Defense Power Up) e em cenas pares ganhe 2 @Protection
-
 ### Regenerar
 No fim de uma cena recupere (4d8 + (Temperância x 2)) de Vida
 
@@ -24,3 +21,6 @@ A reação de Evade é reusada enquanto não falhar no teste
 
 ### Resistência Lendária
 Você perde 50 pontos de vida máxima mas em troca passa a sofrer -20% de dano de um dos seguintes efeitos: @Bleed, @Rupture, @Burn
+
+### Metronome
+No início de cenas ímpares ganhe 2 @(Defense Power Up) e em cenas pares ganhe 2 @Protection

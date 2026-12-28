@@ -26,10 +26,10 @@ Uma vez por cena você pode re rolar uma moeda de uma Skill
 Uma vez por cena ao ativar Clash, ganhe 1 @(Attack Power Up) e 1 @(Defense Power Up) e 1 @(Protection)
 
 ### O Mais Sortudo
-No início de uma cena você tem 20% de chance de ganhar uma ação extra (perdida após seu uso)
+No início de uma cena você tem 20% de chance de ganhar uma ação extra
 
 ### Sorte Lunar
-No início de uma cena você tem 35% de chance de ganhar 1 MP extra (perdido após seu uso)
+No início de uma cena você tem 35% de chance de ganhar 1 MP extra
 
 ### Mobilidade Ardente
 Seu movimento máximo é aumentado em +30 feet
